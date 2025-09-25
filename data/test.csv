@@ -1,0 +1,1106 @@
+﻿ID,이탈(DEVIATION),원인(CAUSE),결과(CONSEQUENCE),현재 안전조치(SAFETY/MANAGEMENT)
+TEST_000,"SAFETY
+(OTHER)",환영공간 진공 배관 필터에서의 막힘,환영공간 진공 형성 지연,글래스 버블(3M사) 단열재 충진
+TEST_001,"NO/LOW FLOW
+(NONE/LESS)","XV-607(GN2 Activation in), XV-401(COLD BOX 후단), XV-503(TT 공급부) 열림 실패",촉매 활성화 지연,시운전 확인
+TEST_002,"HIGH TEMP.
+(MORE)",COLD BOX 진공 파괴,H2 액화 실패,COLD BOX VACUUM SYSTEM
+TEST_003,"LOW PRESS.
+(LESS)",질소 잔량 부족,purge 실패,주기적 압력 잔량 확인
+TEST_004,"LOW PRESS.
+(LESS)",LN2 부족,ACTIVATION 실패,극저온 설계
+TEST_005,"LOW TEMP.
+(LESS)","옥외 설치로 인한 혹한기
+(영하 온도 노출)","촉매 활성화 지연 및 불량
+(50도 이하시)",인슐레이션
+TEST_006,"HIGH FLOW
+(MORE)",He 압축기(CO-201A/B)의 기동시 over shoot & PCV-202 열림 실패 동시 발생,PSV 작동으로 압축기 Oil 외부 누출,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_007,"LOW TEMP.
+(LESS)",H2 공급량 감소,H2 동결 고체화,FT-501 감지 FCV-501 제어 inter-lock (H2 TT 공급부)
+TEST_008,"HIGH PRESS.
+(MORE)",PRV-501(502) 기능 오류(높게 작동),"단 시간 내 200bar 공급시 
+설비 손상","PSV-502,504,505(S.P. 5 barA) (H2 TT 공급부)"
+TEST_009,"LOW PRESS.
+(LESS)","PSV-301,304 닫힘 실패",He 누출,popping test
+TEST_010,"HIGH PRESS.
+(MORE)",공정 전단부 과압 공급,냉동 효율 저하,PSV-301 (S.P. 10.9 bar)
+TEST_011,"NO/LOW FLOW
+(NONE/LESS)",밸브/배관 연결부 및 용접부 등 leak,GN2 누출,튜브 및 lock fitting
+TEST_012,"SAFETY
+(OTHER)",불필요한 BY-PASS line 구성(CV-402),라인 복잡화,"PT-403,404 차압 확인"
+TEST_013,"NO/LOW FLOW
+(NONE/LESS)",인입부 저유량 공급,촉매 활성화 지연,시운전 확인
+TEST_014,"HIGH TEMP.
+(MORE)",GBV-709 개방으로 LN2 배출,LN2 누출 및 손실,"PSV-701,702,703
+RD-7-1,7-2"
+TEST_015,"LOW PRESS.
+(LESS)",Turbine inlet FILLTER (DUST FILTER 5um) 막힘,He 공급 저하,"PT-305,401 차압 확인"
+TEST_016,"NO/LOW FLOW
+(NONE/LESS)","오일 필터(OR-201,202) 막힘 / 차압 발생 (불순물 퇴적)",He 압력 상승,PT-201
+TEST_017,"HIGH LEVEL
+(MORE)",LIC-701 측정 실패,레벨 미인지,"TI-701,701,702,703,704, 705,706"
+TEST_018,"LOW PRESS.
+(LESS)",저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,H2 가스감지기
+TEST_019,"HIGH TEMP.
+(MORE)",외부 화재,설비 손상,소화 설비
+TEST_020,"HIGH FLOW
+(MORE)",He 압축기(CO-201A/B) 후단부 밸브/배관 연결부 및 용접부 등 leak,"오일 필터(OR-201,202) 전단에서 leak 발생시 압축기 Oil 외부 누출",운전시 leak 확인
+TEST_021,"NO/LOW FLOW
+(NONE/LESS)","GH2 튜브트레일러 공급단 밸브, XV-601,602,603,604,606 (LH2 저장탱크 연결배관) 열림 실패",수소 치환 불가,HMI 상에서 확인
+TEST_022,"SAFETY
+(OTHER)",내조의 지지구조물은 내조 및 액화수소의 무게를 견딜 수 있도록 설계반영,액화수소로 인한 사고 발생 가능성,국내 내진 설계 또는 국외 내진 설계 반영
+TEST_023,"NO/LOW FLOW
+(NONE/LESS)",공정 전단부 저유량/저유속 공급,냉동 효율 저하,He 압축기 가동
+TEST_024,"HIGH PRESS.
+(MORE)",XV-702 (T-203 PBU 라인) 닫힘 실패 또는 개방,PBU 라인을 통해 LH2 기화로 인하여 설비 내 압력 상승,"PSV-703 (S.P. 10 barA) 
+(T-203)"
+TEST_025,"LOW PRESS.
+(LESS)","PRV-501(502) 불완전 개방 
+및 열림 실패",gassing-up 실패 또는 시간 지연,"PT-502,503,504,303,307"
+TEST_026,"SAFETY
+(OTHER)",설비 내 전기 및 전류 신호 사용,수소 폭발 분위기 형성시 점화,폭발위험지역 구분
+TEST_027,"LOW PRESS.
+(LESS)","GH2 튜브트레일러 잔량 부족 
+및 교체 지연",gassing-up 불가,주기적 압력 잔량 확인
+TEST_028,"NO/LOW FLOW
+(NONE/LESS)",DUST FILLTER 막힘,purge 시간 지연,PG-501
+TEST_029,"HIGH TEMP.
+(MORE)","T-202 제어이상 불충분 감압 
+(성능 저하)",냉동 효율 저하,"PT-403,404 차압 확인"
+TEST_030,"SAFETY
+(OTHER)",저장탱크의 온도 변화에 대한 재료의 신축흡수조치,온도 차에 의한 손상,환형공간 내 배관은 신축흡수조치 하여 설치
+TEST_031,"NO/LOW FLOW
+(NONE/LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",수소 치환 불가,HMI 상에서 확인
+TEST_032,"HIGH PRESS.
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)","서서히 과압 형성으로 
+설비 손상","PSV-502,504,505(S.P. 5 barA) (H2 TT 공급부)"
+TEST_033,"HIGH FLOW
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)",설비 내부 압력 상승,PG-501
+TEST_034,"WRONG COMPONENT
+(OTHER THAN)","COLD BOX 열교환기(HX-100A/B,101,102,103) 내부 leak",H2 순도 저하,COLD BOX 열교환기 성능 test
+TEST_035,"SAFETY
+(OTHER)",불충분한 수소치환으로 퍼징 질소가스 잔존,LH2 안정적 저장 불가,화재감지시스템
+TEST_036,"HIGH PRESS.
+(MORE)",BOG 대량 발생,"LH2 저장탱크(T-203,304)에서 액화수소 플랜트(COLD BOX)로 역류",CV-601 (LH2 저장탱크 연결배관)
+TEST_037,"HIGH FLOW
+(MORE)",GBV-709 개방으로 전단부 흐름 증가,작업자 동상,보호구 착용
+TEST_038,"HIGH LEVEL
+(MORE)",TRYCOCK 확인 실패,LH2 누출 손실,화재감지시스템
+TEST_039,"HIGH PRESS.
+(MORE)",GH2 튜브트레일러 압력조절밸브 세팅 오류(고압),단시간 내 GH2 튜브트레일러의 200bar 공급시 설비 배관 손상,압력조절밸브 후단 압력계
+TEST_040,"HIGH TEMP.
+(MORE)",H2 유량 증가,H2 액화 불량,HIGH FLOW 참조
+TEST_041,"NO/LOW FLOW
+(NONE/LESS)",FCV-603(604) 열림 실패,쿨다운 실패,HMI 상에서 확인
+TEST_042,"LOW PRESS.
+(LESS)",PRV-501 불완전 개방,purge 시간 지연,PG-501
+TEST_043,"HIGH FLOW
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)",GH2 불충분한 액화,"PT-501,502"
+TEST_044,"HIGH PRESS.
+(MORE)",PRV-501(502) 기능 오류(높게 작동),GH2 불충분한 액화,PT-502 감지로 XV-501 차단 inter-lock (H2 TT 공급부)
+TEST_045,"NO/LOW FLOW
+(NONE/LESS)",BV-508(LH2 저장탱크 연결 라인) 닫힘 실패,LH2 저장탱크 측으로 GH2 유입으로 LH2 BOG 발생,작업 전 밸브 확인
+TEST_046,"LOW PRESS.
+(LESS)",LN2 부족,purge 실패,극저온 설계
+TEST_047,"LOW PRESS.
+(LESS)","XV-501,503, PRV-501(502), FCV-501(H2 TT 공급부), PCV-301, XV-401(COLD BOX) 열림 실패 (자동밸브)",설비 급속 과냉각으로 손상,"PT-501,502"
+TEST_048,"NO/LOW FLOW
+(NONE/LESS)",LH2 저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,LH2 저장 실패,화재감지시스템
+TEST_049,"WRONG COMPONENT
+(OTHER THAN)",기화기 이상으로 LN2 공급,치환 불가,배관 상태 육안 확인
+TEST_050,"NO/LOW FLOW
+(NONE/LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 세팅값보다 낮게 감압",수소 치환 지연 또는 불가,압력조절밸브 후단 압력계
+TEST_051,"SAFETY
+(OTHER)",P&F 측 N2 진공 pumping에 따른 위험,수소 P&F 측 역류 고려,소화 설비
+TEST_052,"NO/LOW FLOW
+(NONE/LESS)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(낮게 셋팅)",설비 급속 과냉각으로 손상,He line 온도 감지
+TEST_053,"HIGH PRESS.
+(MORE)",인입측 압력 상승,냉동 공정 배관 및 장치 손상,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_054,"HIGH TEMP.
+(MORE)",불충분한 쿨다운으로 배관 및 탱크 LH2 공급 시 다량 기화,GH2 벤트관으로 방출 손실,육안으로 아이싱 확인
+TEST_055,"ADDED COMPONENT
+(AS WELL AS)",열교환기 내부 leak,"He 배관 내 H2, N2 혼입",FT-201 (AB-201 후단)
+TEST_056,"NO/LOW FLOW
+(NONE/LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,정기 점검
+TEST_057,"SAFETY
+(OTHER)",외조의 과압안전장치를 씰 오프(seal off) 밸브 가공품 사용,씰 오프(seal off) 밸브의 성능 확인 어려움,내조의 지지구조물은 내조 및 액화수소의 무게를 견딜 수 있도록 설계반영
+TEST_058,"NO/LOW FLOW
+(NONE/LESS)","N2 공급단 밸브, XV 607 열림 실패",쿨다운 실패,HMI 상에서 확인
+TEST_059,"LOW PRESS.
+(LESS)",XV-206 (He 압축부) 불완전 개방,냉동 효율 저하,Fail Close
+TEST_060,"SAFETY
+(OTHER)",작업자 접촉,동상 등 저온화상,저온 장갑 등 보호구
+TEST_061,"SAFETY
+(OTHER)",극저온 설비 탱크 등의 단열성능 유지,과압 발생 및 폭발,단열재 충진시 진공 배관은 하부에 설치하고 상부에서 단열재 투입하여 진공도 형성
+TEST_062,"NO/LOW FLOW
+(NONE/LESS)","COLD BOX 열교환기(HX-100A/B,101,102,103) 내부 leak",COLD BOX 내에 GH2 내부 누출,COLD BOX VACUUM SYSTEM
+TEST_063,"LOW PRESS.
+(LESS)","COLD BOX 열교환기(HX-100A/B,101,102,103) 내부 leak",COLD BOX 내에 GH2 내부 누출,COLD BOX VACUUM SYSTEM
+TEST_064,"NO/LOW FLOW
+(NONE/LESS)",Turbine inlet FILLTER (DUST FILTER 5um) 막힘,He 공급 저하,"PT-305,401 차압 확인"
+TEST_065,"LOW PRESS.
+(LESS)",저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,치환 지연,작업 전 leak 확인
+TEST_066,"LOW PRESS.
+(LESS)","PRV-501(502) 불완전 개방 
+및 열림 실패",gassing-up 실패 또는 시간 지연,PG-501
+TEST_067,"HIGH PRESS.
+(MORE)","FCV-701, GBV-716 개방으로 기화량 과다",탱크 내 과압분위기 형성,GBV-703 개방
+TEST_068,"NO LEVEL
+(NONE)",GBV-703 (T-203 H2 OUTLET) 닫힘 실패 또는 필링 중 개방,LH2 외부 누출로 인한 화재/폭발 또는 작업자 질식 가능,드립 트레이
+TEST_069,"NO/LOW FLOW
+(NONE/LESS)","XV-501,503, PRV-501(502), FCV-501(H2 TT 공급부), PCV-301, XV-401(COLD BOX) 열림 실패 (자동밸브)",gassing-up 시간 지연,PG-501
+TEST_070,"HIGH TEMP.
+(MORE)",불충분한 쿨다운으로 배관 및 탱크 LH2 공급 시 다량 기화,GH2 벤트관으로 방출 손실,"TI-801,802,803,804,805,806 (T-204 내부)"
+TEST_071,"HIGH TEMP.
+(MORE)",GBV-709 개방으로 LN2 배출,쿨다운 실패,"PSV-701,702,703
+RD-7-1,7-2"
+TEST_072,"WRONG 
+COMPONENT
+(OTHER THAN)",작업자 실수로 질소퍼징 공정 없이 GH2/LH2 공급,쿨다운 실패,수소감지시스템
+TEST_073,"NO/LOW FLOW
+(NONE/LESS)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(낮게 셋팅)",설비 급속 과냉각으로 손상,PG-501
+TEST_074,"HIGH FLOW
+(MORE)","FCV-603,604 (LH2 저장탱크 연결배관) 세팅값보다 높게 공급",배관 및 설비 내 압력 상승,압력조절밸브 후단 압력계
+TEST_075,"WRONG COMPONENT
+(OTHER THAN)",기화기 이상으로 LN2 공급,thermal shock,배관 상태 육안 확인
+TEST_076,"HIGH FLOW
+(MORE)",공정 전단부 과유량/과유속 공급,냉동 효율 저하,FT-201 (AB-201 후단)
+TEST_077,"LOW TEMP.
+(LESS)",잘못된 라인 사용으로 LN2 공급,배관 내 수분 응결,"TI-603,304"
+TEST_078,"LOW PRESS.
+(LESS)","GH2 튜브트레일러 잔량 부족 
+및 교체 지연",gassing-up 불가,GH2 튜브트레일러 교체 확인 
+TEST_079,"HIGH PRESS.
+(MORE)","FCV-603,604 (LH2 저장탱크 연결배관) 세팅값보다 높게 공급 또는 전량 개방",단시간 내 GH2 튜브트레일러의 200bar 공급시 설비 배관 손상,"파열판 RD-701,702 (S.P. 10.45 barA) (T-204)"
+TEST_080,"HIGH TEMP.
+(MORE)",COLD BOX 진공 파괴,H2 액화 실패,COLD BOX VACUUM SYSTEM
+TEST_081,"HIGH PRESS.
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)",COLD BOX 열교환기 손상,PT-502 감지로 XV-501 차단 inter-lock (H2 TT 공급부)
+TEST_082,"HIGH FLOW
+(MORE)",공급측에서 과공급,필링 시 overflow,"LIC-701, LG-701 (T-203)"
+TEST_083,"HIGH PRESS.
+(MORE)",레귤레이터 세팅 오류(고압) 공급측에서 높게 공급,치환 불충분,"PSV-803,801,802 (S.P. 10 barA) (T-204)"
+TEST_084,"NO/LOW FLOW
+(NONE/LESS)","He 압축기(CO-201A/B) 전단 
+DUST FILLTER #100 막힘",진공(음압) 형성,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_085,"HIGH FLOW
+(MORE)",공급측에서 과공급,필링 시 overflow,수소감지시스템
+TEST_086,"HIGH TEMP.
+(MORE)",외부 화재,설비 손상,소화 설비
+TEST_087,"HIGH PRESS.
+(MORE)","오일 필터(OR-201,202) 막힘 / 차압 발생 (불순물 퇴적)",He 압축기(CO-201A/B) 손상,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_088,"LOW PRESS.
+(LESS)",BV-305(COLD BOX) 열림 실패,COLD BOX 열교환기 과냉각,작업자 교차 확인
+TEST_089,"ADDED COMPONENT
+(AS WELL AS)",P&F 체결시 이물질 혼입,FCV-501 손상,DUST FILLTER
+TEST_090,"NO/LOW FLOW
+(NONE/LESS)","BV-502,504,513(H2 TT 공급부 P&F), BV-507(ACTIVATION OUT), BV-306(COLD BOX P&F) 닫힘 실패",P&F 측으로 GH2 대기 누출,H2 가스감지기
+TEST_091,"ADDED COMPONENT
+(AS WELL AS)",열교환기 내부 leak,He 순도 저하,FT-201 (AB-201 후단)
+TEST_092,"HIGH PRESS.
+(MORE)",XV-205 (COLD BOX 공급) 열림 실패,상온 고압부 측 배관 및 장치 손상,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_093,"HIGH PRESS.
+(MORE)",LH2 단열 이중배관 및 LH2 저장탱크의 단열 파괴,BACK FLOW 발생,진공 gauge
+TEST_094,"LOW PRESS.
+(LESS)","COLD BOX 열교환기
+(HX-101,102) 밸브/배관 연결부 및 용접부 등 leak",He 누출,운전 중 leak 확인
+TEST_095,"HIGH TEMP.
+(MORE)",불충분한 쿨다운으로 배관 및 탱크 LH2 공급 시 다량 기화,GH2 벤트관으로 방출 손실,LIC-701 (T-203) 알람
+TEST_096,"NO/LOW FLOW
+(NONE/LESS)","COLD BOX 열교환기(HX-100A/B,101,102,103) 내부 leak",COLD BOX 내에 GH2 내부 누출,COLD BOX VACUUM SYSTEM
+TEST_097,"LOW PRESS.
+(LESS)",작업자의 실수로 PRV-501(502) 셋팅 오류(낮게 셋팅),설비 급속 과냉각으로 손상,PG-501
+TEST_098,"NO/LOW FLOW
+(NONE/LESS)",LH2 저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,주변 작업자 동상,보호구 착용
+TEST_099,"NO/LOW FLOW
+(NONE/LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,"TI-603,604 (LH2 저장탱크 연결배관)"
+TEST_100,"NO/LOW FLOW
+(NONE/LESS)",LH2 저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,쿨다운 및 필링 실패,"용접부 검사, leak 테스트"
+TEST_101,"HIGH FLOW
+(MORE)",He 압축기(CO-201A/B)의 기동시 over shoot & PCV-202 열림 실패 동시 발생,PSV 작동으로 압축기 Oil 외부 누출,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_102,"SAFETY
+(OTHER)",LH2 저장탱크 외부 지지대의 재질이 STS재질의 외부화재 버팀정도,외부화재로 인한 STS재질 변형,2시간 이상 내화성능을 갖는 내화페인트 도막
+TEST_103,"NO/LOW FLOW
+(NONE/LESS)",LH2 저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,LH2 외부 누출로 인한 화재/폭발 또는 작업자 질식 가능,thermal test
+TEST_104,"HIGH PRESS.
+(MORE)",작업자 실수로 질소 라인 밸브 대신 수소 라인 밸브 공급,"ACTIVATION OUT 라인 
+수소 누출",H2 가스감지기
+TEST_105,"HIGH FLOW
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)",저장탱크의 vent로 H2 손실,PG-501
+TEST_106,"NO/LOW FLOW
+(NONE/LESS)",BV-303 (COLD BOX 회수 후단) 열림 실패,냉동 공정 불가,PT-209 (He 압축부)
+TEST_107,"LOW PRESS.
+(LESS)","PSV-501,502,504,505(H2 TT 공급부), PSV-306,303(COLD BOX), PSV-605,603,604(LH2 저장탱크 연결배관) 닫힘 실패",GH2 대기 vent 손실,popping test
+TEST_108,"LOW PRESS.
+(LESS)","FCV-603,604(액라인) 부분 개방",수분 및 산소의 제거 불량,HMI 상에서 확인
+TEST_109,"ADDED COMPONENT
+(AS WELL AS)",GH2 튜브트레일러 체결호스를 통한 수분 및 이물질 유입,수분 결빙으로 배관 막힘 또는 손상,GH2 튜브 트레일러 체결부와 공급설비 사이에 P&F Port 설치
+TEST_110,"NO LEVEL
+(NONE)",GBV-709 개방으로 LN2 배출,쿨다운 실패,조작 확인
+TEST_111,"HIGH PRESS.
+(MORE)","ACTIVATION OUT 라인 
+열림 실패",COLD BOX 열교환기의 손상,"PSV-303,306 (S.P. 3 barA) (COLD BOX)"
+TEST_112,"HIGH TEMP.
+(MORE)",외부 화재,설비 손상,소화 설비
+TEST_113,"HIGH FLOW
+(MORE)",GBV-709 개방으로 전단부 흐름 증가,LN2 누출 및 손실,HMI 상에서 확인
+TEST_114,"NO/LOW FLOW
+(NONE/LESS)","COLD BOX 열교환기
+(HX-103,102,101,100A/B) 밸브/배관 연결부 및 용접부 등 leak",He 누출,운전 중 leak 확인
+TEST_115,"HIGH PRESS.
+(MORE)","FCV-603,604 (LH2 저장탱크 연결배관) 세팅값보다 높게 공급 또는 전량 개방",단시간 내 GH2 튜브트레일러의 200bar 공급시 설비 배관 손상,"PSV-703,701,702 (S.P. 10 barA) (T-203)"
+TEST_116,"NO/LOW FLOW
+(NONE/LESS)","오일 필터(OR-201,202) 막힘 / 차압 발생 (불순물 퇴적)",He 압력 상승,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_117,"LOW PRESS.
+(LESS)",밸브/배관 연결부 및 용접부 등 leak,GN2 누출,작업 전 leak 확인
+TEST_118,"NO/LOW FLOW
+(NONE/LESS)","GH2 튜브트레일러 잔량 부족 
+및 교체 지연",gassing-up 불가,GH2 튜브트레일러 교체 확인 
+TEST_119,"NO/LOW FLOW
+(NONE/LESS)","GBV-807,808 (T-204) 열림 실패 또는 미개방",쿨다운 및 필링 실패,"TI-801,802,803,804,805,806 (T-204 내부)"
+TEST_120,"LOW PRESS.
+(LESS)",레귤레이터 세팅 오류(저압)로 공급측에서 낮게 공급,치환 지연,작업자 교차 확인
+TEST_121,"HIGH PRESS.
+(MORE)","T-201 제어이상 불충분 감압 
+(성능 저하)",냉동 효율 저하,FCV-401 차단
+TEST_122,"LOW PRESS.
+(LESS)","XV-501,503, PRV-501(502), FCV-501(H2 TT 공급부), PCV-301, XV-401(COLD BOX) 열림 실패 (자동밸브)",설비 급속 과냉각으로 손상,PG-501
+TEST_123,"LOW PRESS.
+(LESS)","FCV-603,604(액라인) 부분 개방",GN2 치환 지연,HMI 상에서 확인
+TEST_124,"LOW PRESS.
+(LESS)",DUST FILLTER 막힘,COLD BOX 열교환기 과냉각,polishing(clean) 배관 사용
+TEST_125,"HIGH TEMP.
+(MORE)","LH2 저장탱크(T-203,204) 및 단열 이중배관의 단열성능 저하",저장탱크 내 LH2 기화 BOG 대량 발생,"TI-701,702,703,704,705,706 (T-203 내부)"
+TEST_126,"NO/LOW FLOW
+(NONE/LESS)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(낮게 셋팅)",설비 급속 과냉각으로 손상,H2 line 온도 감지
+TEST_127,"NO/LOW FLOW
+(NONE/LESS)",COLD BOX 열교환기(HX-100A/B) 밸브/배관 연결부 및 용접부 등 leak,He 누출,운전 중 leak 확인
+TEST_128,"LOW PRESS.
+(LESS)",밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,일상 점검
+TEST_129,"HIGH FLOW
+(MORE)",COLD BOX 후단부 밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,H2 가스감지기
+TEST_130,"ADDED COMPONENT
+(AS WELL AS)",열교환기 내부 leak,He 팽창기 손상,FT-201 (AB-201 후단)
+TEST_131,"LOW TEMP.
+(LESS)",H2 유량 감소,H2 동결 고체화,COLD BOX 내 온도센서
+TEST_132,"NO/LOW FLOW
+(NONE/LESS)",GBV-xxx (He 압축기 인입부) 열림 실패,He 압축기(CO-201A/B) 손상,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_133,"HIGH TEMP.
+(MORE)","인입 측 온도 조절 실패
+(열교환기 온도 조절 실패)",COLD BOX 열교환기의 손상 (65도 이상시),"TE/TI-503,502"
+TEST_134,"LOW TEMP.
+(LESS)",LN2 공급,촉매 활성화 실패,인입측 온도센서
+TEST_135,"HIGH TEMP.
+(MORE)","LH2 저장탱크(T-203,204) 및 단열 이중배관의 단열성능 저하",단열 이중배관 및 LH2 저장탱크 내 LH2 기화 BOG 대량 발생,XV-701 (T-203 vent) 개방으로 vent 방출
+TEST_136,"WRONG COMPONENT
+(OTHER THAN)",작업자 실수로 GN2 공급,수소 치환 불가,HMI 상에서 확인
+TEST_137,"LOW PRESS.
+(LESS)","PSV-501,502,503,054 닫힘 실패",GH2 벤트관으로 방출 손실,시운전 확인
+TEST_138,"NO/LOW FLOW
+(NONE/LESS)","오일 필터(OR-201,202) 막힘 / 차압 발생 (불순물 퇴적)",He 압력 상승,"Trap-201,202"
+TEST_139,"WRONG COMPONENT
+(OTHER THAN)",용접 후 배관 cleaning 불량,촉매 손상,시공시 확인
+TEST_140,"LOW PRESS.
+(LESS)","GN2 공급단 밸브, XV-607, 606,603,604(액라인), 608,601,602(기체라인) 부분 개방",수분 및 산소의 제거 불량,밸브 이상 발견시 교체
+TEST_141,"LOW PRESS.
+(LESS)","PSV-501,502,503,054 닫힘 실패",vent 질소 대기 누출,시운전 확인
+TEST_142,"SAFETY
+(OTHER)",환영공간 진공 배관 필터에서의 막힘,환영공간 내부 상부와 하부의 압력 차이 발생,단열재 충진시 진공 배관은 하부에 설치하고 상부에서 단열재 투입하여 진공도 형성
+TEST_143,"NO/LOW FLOW
+(NONE/LESS)",XV-206 (He 압축부) 열림 실패,냉동 공정 불가,FT-201 (AB-201 후단)
+TEST_144,"HIGH FLOW
+(MORE)",COLD BOX 후단부 밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,작업 전 leak 확인
+TEST_145,"NO/LOW FLOW
+(NONE/LESS)","GBV-xxx,202,206 (He 상온 고압라인) 열림 실패",He 압력 상승,초기 시공 설치시 확인 후 조작 금지
+TEST_146,"HIGH PRESS.
+(MORE)",레귤레이터 세팅 오류(고압) 공급측에서 높게 공급,안전밸브 개방,HMI 상에서 확인
+TEST_147,"SAFETY
+(OTHER)",상온 진공 유지 시험에 글래스 버블에 대한 기준 없음,글래스 버블에 대한 기준 부재,내조의 지지구조물은 내조 및 액화수소의 무게를 견딜 수 있도록 설계반영
+TEST_148,"HIGH LEVEL
+(MORE)",작업자 인지 실패,액화질소 하중에 의한 손상,LIC-701 HH알람
+TEST_149,"HIGH PRESS.
+(MORE)",PRV-501(502) 기능 오류(높게 작동),"단 시간 내 200bar 공급시 
+설비 손상","PSV-502,504,505(S.P. 5 barA) (H2 TT 공급부)"
+TEST_150,"NO/LOW FLOW
+(NONE/LESS)","GBV-706,707,708,704, XV-702,701(T-203) 열림 실패",수소 치환 불가 또는 지연,조작 확인
+TEST_151,"LOW PRESS.
+(LESS)",GBV-703 (T-203 LH2 OUTLET) 닫힘 실패,GH2 대기 누출,H2 가스감지기
+TEST_152,"NO/LOW FLOW
+(NONE/LESS)","BV-502,504,514,515, 516,517,507 열림 실패",purge 시간 지연,FT-501
+TEST_153,"LOW PRESS.
+(LESS)","PSV-401,402 닫힘 실패",냉동 효율 저하,시운전 확인
+TEST_154,"ADDED COMPONENT
+(AS WELL AS)","배관 내 용접 팁, 용접 시 불순물 잔류",배관 및 설비 손상,용접 시 확인 후 작업
+TEST_155,"NO/LOW FLOW
+(NONE/LESS)","오일 필터(OR-201,202) 막힘 / 차압 발생 (불순물 퇴적)",He 압력 상승,"AT-201,202"
+TEST_156,"HIGH PRESS.
+(MORE)",인입측 압력 상승,냉동 공정 배관 및 장치 손상,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_157,"SAFETY
+(OTHER)",작업자 접촉,동상 등 저온화상,저온 장갑 등 보호구
+TEST_158,"HIGH PRESS.
+(MORE)",GBV-703 닫음,탱크 내 과압분위기 형성,"PSV-701,702
+RD-7-1,7-2"
+TEST_159,"HIGH PRESS.
+(MORE)","He 압축기(CO-201A/B) 후단 
+DUST FILLTER #100 막힘",흡수기(AB-201) 손상,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_160,"BACK FLOW
+(REVERSE)",XV-606 닫힘 실패로 LH2 기화 및 LH2 액라인에서 GN2 라인으로 역류,GN2/LN2 line LH2 유입,배관내 LH2 기화 방출을 위한 PSV-606 (S.P. 10.6barA)
+TEST_161,"SAFETY
+(OTHER)","진공단열 파괴시 인지 미흡에 
+따른 위험","서서히 과압 형성으로 
+설비 손상","PSV-605,603,604(S.P. 3 barA) (LH2 저장탱크 열결배관)"
+TEST_162,"HIGH PRESS.
+(MORE)",XV-205 (COLD BOX 공급) 열림 실패,상온 고압부 측 배관 및 장치 손상,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_163,"HIGH FLOW
+(MORE)",공급측에서 과공급,필링 시 overflow,드립 트레이
+TEST_164,"SAFETY
+(OTHER)","내조와 외조 사이에 발생하는 응력 발생(열충격, 하중 등)",내조 붕괴,국내 내진 설계 또는 국외 내진 설계 반영
+TEST_165,"HIGH TEMP.
+(MORE)",외부 화재,설비 손상,소화 설비
+TEST_166,"LOW PRESS.
+(LESS)","PSV-401,402 닫힘 실패",He 누출 손실,popping test
+TEST_167,"SAFETY
+(OTHER)",LN2 70% 이상 과충전 시 내조 서포트 파손,탱크 내조 지지 실패로 외조와 접촉,TRYCOCK으로 확인
+TEST_168,"HIGH PRESS.
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)",GH2 불충분한 액화,"PSV-306,303(S.P. 3 barA) (COLD BOX)"
+TEST_169,"SAFETY
+(OTHER)",단열성능시험시 액화수소로 성능시험을 실시,액화수소로 인한 사고 발생 가능성,내조의 지지구조물은 내조 및 액화수소의 무게를 견딜 수 있도록 설계반영
+TEST_170,"NO/LOW FLOW
+(NONE/LESS)",FCV-501 조절 실패 (낮게 셋팅),COLD BOX 열교환기 과냉각,"PT-503,504"
+TEST_171,"LOW PRESS.
+(LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 부분 개방",수소 치환 지연,HMI 상에서 확인
+TEST_172,"NO/LOW FLOW
+(NONE/LESS)",DUST FILLTER 막힘,불충분한 gassing-up,"PT-501,502 차압 확인"
+TEST_173,"LOW TEMP.
+(LESS)","인입 측 온도 조절 실패
+(열교환기 온도 조절 실패)","촉매 활성화 지연 및 불량
+(50도 이하시)",인입측 온도센서
+TEST_174,"SAFETY
+(OTHER)",수직구조의 액화수소 저장탱크 등의 지지구조물에 대한 상세 기준 필요,레그(leg) 및 기초 또는 패드(pad)의 적정 설계 반영 필요,국내 내진 설계 또는 국외 내진 설계 반영
+TEST_175,"SAFETY
+(OTHER)",LN2 공정에서 기화하여 GN2 공급,LN2 유입에 의한 손상,LN2 에서 GN2 공급 방식의 미결정
+TEST_176,"SAFETY
+(OTHER)",P&F 측 N2 진공 pumping에 따른 위험,"CV501,502의 위치 고려",소화 설비
+TEST_177,"NO/LOW FLOW
+(NONE/LESS)","수소공급부 XV-501, FCV-501 열림 실패(자동밸브)",purge 시간 지연,작업 전 확인
+TEST_178,"NO/LOW FLOW
+(NONE/LESS)","GBV-xxx,202,206 (He 상온 고압라인) 열림 실패",He 압력 상승,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_179,"LOW TEMP.
+(LESS)",catalyst 비활성화,H2 동결 고체화,COLD BOX 내 온도센서
+TEST_180,"HIGH TEMP.
+(MORE)","인입 측 온도 조절 실패
+(열교환기 온도 조절 실패)",COLD BOX 열교환기의 손상 (65도 이상시),인입측 온도센서
+TEST_181,"NO/LOW FLOW
+(NONE/LESS)","XV-501,503, PRV-501(502), FCV-501(H2 TT 공급부), PCV-301, XV-401(COLD BOX) 열림 실패 (자동밸브)",설비 급속 과냉각으로 손상,He line 온도 감지
+TEST_182,"NO/LOW FLOW
+(NONE/LESS)","튜브트레일러 연결부 BV-501(503), 514,516 (515,517)(H2 TT 공급부), BV-305(COLD BOX) 열림 실패",gassing-up 시간 지연,PG-501
+TEST_183,"SAFETY
+(OTHER)",LH2와 극저온 빙결에 의한 주변 공기 중 빙결 산소 접촉,폭발 발생,이중단열 밸브 사용
+TEST_184,"HIGH FLOW
+(MORE)",공급측에서 과공급,필링 시 overflow,"LIC-801, LG-801 (T-204)"
+TEST_185,"HIGH FLOW
+(MORE)",공급측에서 과공급,압력 상승,HMI 상에서 확인
+TEST_186,"LOW PRESS.
+(LESS)","XV-501,503, PRV-501(502), FCV-501(H2 TT 공급부), PCV-301, XV-401(COLD BOX) 열림 실패 (자동밸브)",설비 급속 과냉각으로 손상,He line 온도 감지
+TEST_187,"HIGH PRESS.
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)","서서히 과압 형성으로 
+설비 손상","PSV-306,303(S.P. 3 barA) (COLD BOX)"
+TEST_188,"LOW TEMP.
+(LESS)",H2 유량 감소,H2 동결 고체화,FT-501 감지 FCV-501 제어 inter-lock (H2 TT 공급부)
+TEST_189,"NO/LOW FLOW
+(NONE/LESS)",XV-205 (COLD BOX 공급) 열림 실패,He 압력 상승,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_190,"HIGH TEMP.
+(MORE)","LH2 저장탱크(T-203,204) 및 단열 이중배관의 단열성능 저하",단열 이중배관 및 LH2 저장탱크 내 LH2 기화 BOG 대량 발생,XV-801 (T-204 vent) 개방으로 vent 방출
+TEST_191,"HIGH PRESS.
+(MORE)",작업자 실수로 질소 라인 밸브 대신 수소 라인 밸브 공급,purge 불가,H2 가스감지기
+TEST_192,"HIGH TEMP.
+(MORE)",외부 화재,설비 파손,화재감지시스템
+TEST_193,"HIGH TEMP.
+(MORE)",H2 공급량 증가,H2 액화 실패,FT-501 감지 FCV-501 제어 inter-lock (H2 TT 공급부)
+TEST_194,"HIGH TEMP.
+(MORE)",외부 화재,설비 손상,화재 감지기
+TEST_195,"LOW TEMP.
+(LESS)",H2 공급량 감소,H2 동결 고체화,FT-501 감지 FCV-501 제어 inter-lock (H2 TT 공급부)
+TEST_196,"HIGH TEMP.
+(MORE)",He 압축기(CO-201A/B) 냉각수/오일 공급 저하 또는 공급 중단,냉동 효율 저하,압축기 내 Oil 공급 장치
+TEST_197,"NO/LOW FLOW
+(NONE/LESS)",ADSORBER 막힘,He 공급 저하,"PT-304,305"
+TEST_198,"HIGH TEMP.
+(MORE)",외부 화재,설비 내 압력 상승,화재 감지기
+TEST_199,"LOW PRESS.
+(LESS)","GH2 튜브트레일러 잔량 부족 
+및 교체 지연",COLD BOX 열교환기 과냉각,주기적 압력 잔량 확인
+TEST_200,"NO/LOW FLOW
+(NONE/LESS)",XV-205 (COLD BOX 공급) 열림 실패,He 압력 상승,"PSV-201,203,206
+(S.P. 10.9 barA)"
+TEST_201,"SAFETY
+(OTHER)",과도한 BOG 발생,내조 과압 발생,재액화 배관 연결부 설치 의무화
+TEST_202,"HIGH TEMP.
+(MORE)",외부 화재,화재 폭발,화재감지시스템
+TEST_203,"NO/LOW FLOW
+(NONE/LESS)",FCV-501 조절 실패 (낮게 셋팅),gassing-up 시간 지연,"PT-503,504"
+TEST_204,"HIGH PRESS.
+(MORE)",필링 시 GBV-802 (T-204 TRYCOCK) 열림 실패 또는 미개방,적정량 필링 실패,"LIC-801, LG-801 (T-204)"
+TEST_205,"SAFETY
+(OTHER)","헬륨 누출 시험시 내조와 환형공간 사이의 경우, 질량 분광기를 환형공간에 위치시키도록 명시 됨",구조적으로 환형공간 내 질량분광기 설치 불가,내조의 지지구조물은 내조 및 액화수소의 무게를 견딜 수 있도록 설계반영
+TEST_206,"LOW PRESS.
+(LESS)",COLD BOX 전단부 밸브/배관 연결부 및 용접부 등 leak,COLD BOX 열교환기 과냉각,H2 가스감지기
+TEST_207,"LOW PRESS.
+(LESS)",COLD BOX 열교환기(HX-100A/B) 밸브/배관 연결부 및 용접부 등 leak,He 누출,운전 중 leak 확인
+TEST_208,"NO/LOW FLOW
+(NONE/LESS)","GH2 튜브트레일러 잔량 부족 
+및 교체 지연",gassing-up 불가,주기적 압력 잔량 확인
+TEST_209,"SAFETY
+(OTHER)","PSV 열림 실패 또는 전단 보수용 밸브, BV-521,522,524,526 (H2 TT 공급부), BV-606, 605,603,604(LH2 저장탱크 연결배관) 열림 실패",이상 과압 발생시 과압방출 불가,popping test
+TEST_210,"NO/LOW FLOW
+(NONE/LESS)","GBV-xxx,202,206 (He 상온 고압라인) 열림 실패",He 압력 상승,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_211,"NO LEVEL
+(NONE)","XV-607, FCV-603,604 열림 실패",쿨다운 실패,"TI-603,604"
+TEST_212,"HIGH FLOW
+(MORE)","XV-607,608 (GN2 Activation in line) 닫힘 실패",공정 외 배관(GN2/LN2)에 GH2 가스 유입,LN2/GN2 Line 전단 차단 밸브
+TEST_213,"HIGH TEMP.
+(MORE)",COLD BOX 열교환기(HX-100A/B)의 LN2 공급 저하,H2 액화 실패,TE/TI-306 감지 FCV-301 제어 inter-lock (LN2 라인)
+TEST_214,"WRONG COMPONENT
+(OTHER THAN)",He 압축기(CO-201A/B) 전단부 밸브/배관 연결부 및 용접부 등 leak,He 누출 가능,"PCV-203 열림 로직으로 
+BUT-201에서 압력 공급"
+TEST_215,"HIGH TEMP.
+(MORE)",열교환기 성능 저하,H2 액화 불충분,정기점검
+TEST_216,"NO LEVEL
+(NONE)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,HMI 상에서 확인
+TEST_217,"HIGH LEVEL
+(MORE)",작업자 인지 실패,공정 지연,TRYCOCK으로 확인
+TEST_218,"HIGH TEMP.
+(MORE)",H2 공급량 증가,H2 액화 실패,FT-501 감지 FCV-501 제어 inter-lock (H2 TT 공급부)
+TEST_219,"NO/LOW FLOW
+(NONE/LESS)","GBV-708,707,706,702 (T-203) 열림 실패",GN2 치환 불가,작업전 밸브 개폐 상태 확인
+TEST_220,"HIGH FLOW
+(MORE)","XV-606,607 동시 닫힘 실패",BACK FLOW 발생,PSV-606 (S.P. 10.6barA)
+TEST_221,"HIGH PRESS.
+(MORE)","T-202 제어이상 불충분 감압 
+(성능 저하)",저압부측 손상,turbine 입구 측 valve 제어
+TEST_222,"HIGH TEMP.
+(MORE)",외부 화재,화재 폭발,화재감지시스템
+TEST_223,"LOW PRESS.
+(LESS)","GH2 튜브트레일러 잔량 부족 
+및 교체 지연",COLD BOX 열교환기 과냉각,GH2 튜브트레일러 교체 확인 
+TEST_224,"NO/LOW FLOW
+(NONE/LESS)","GBV-xxx,202,206 (He 상온 고압라인) 열림 실패",He 압력 상승,"PSV-201,203,206
+(S.P. 10.9 barA)"
+TEST_225,"NO/LOW FLOW
+(NONE/LESS)",공정 전단부 저유량/저유속 공급,"turbine 고유진동수 구간 
+유지시 진동 파손",RPM 모니터링
+TEST_226,"SAFETY
+(OTHER)",내조/외조 과압안전장치,과압 발생시 과압 방출 불가로 폭발,외조 SEAL-OFF PORT
+TEST_227,"LOW PRESS.
+(LESS)",FCV-501 조절 실패 (낮게 셋팅),COLD BOX 열교환기 과냉각,FT-501
+TEST_228,"HIGH PRESS.
+(MORE)",레귤레이터 세팅 오류(고압) 공급측에서 높게 공급,치환 불충분,"PSV-605,603,604(S.P. 3 barA) (LH2 저장탱크 열결배관)"
+TEST_229,"NO/LOW FLOW
+(NONE/LESS)","N2 공급단 밸브, XV 607 열림 실패",쿨다운 실패,"TI-603,604, 701,702,703,704,705,706"
+TEST_230,"NO/LOW FLOW
+(NONE/LESS)",GH2 튜브트레일러 체결 불량,GH2 대기 누출,H2 가스감지기
+TEST_231,"LOW PRESS.
+(LESS)",공정 전단부 저압 공급,냉동 효율 저하,"PT-305,401"
+TEST_232,"NO/LOW FLOW
+(NONE/LESS)","공급배관 및 밸브 접합부, 용접부 leak",배관 및 누출부위 동결,thermal test
+TEST_233,"WRONG COMPONENT
+(OTHER THAN)",He 압축기(CO-201A/B) 전단부 밸브/배관 연결부 및 용접부 등 leak,압력 저하,"PCV-203 열림 로직으로 
+BUT-201에서 압력 공급"
+TEST_234,"NO/LOW FLOW
+(NONE/LESS)",He 압축기(CO-201A/B) 성능 저하(노후),압축 효율 저하,FT-201 (AB-201 후단)
+TEST_235,"HIGH FLOW
+(MORE)",공급측에서 과공급,GN2 과다 사용,HMI 상에서 확인
+TEST_236,"NO/LOW FLOW
+(NONE/LESS)","GN2 공급단 밸브, XV-607, 606,603,604(액라인), 608,601,602(기체라인) 열림 실패",수분 및 산소의 제거 불가,HMI 상에서 확인
+TEST_237,"HIGH FLOW
+(MORE)",공급측에서 과공급,쿨다운 시 설비 thermal shock,"LIC-801, LG-801 (T-204)"
+TEST_238,"HIGH FLOW
+(MORE)",공급측에서 과공급,필링 시 overflow,화재감지시스템
+TEST_239,"HIGH FLOW
+(MORE)",He 압축기(CO-201A/B)의 기동시 over shoot & PCV-202 열림 실패 동시 발생,He 압력 상승,"PSV-201,203,206
+(S.P. 10.9 barA)"
+TEST_240,"NO/LOW FLOW
+(NONE/LESS)",전단부 밸브/배관 연결부 및 용접부 등 leak,GN2 누출,튜브 및 lock fitting
+TEST_241,"HIGH FLOW
+(MORE)",공급측에서 과공급,쿨다운 시 설비 thermal shock,TRYCOCK
+TEST_242,"LOW PRESS.
+(LESS)",He 압축기(CO-201A/B) 성능 저하(노후),냉동 효율 저하,spare 압축기 보유(병렬 구조)
+TEST_243,"HIGH PRESS.
+(MORE)",LH2 단열 이중배관 및 LH2 저장탱크의 단열 파괴,냉동 정체,진공 gauge
+TEST_244,"LOW PRESS.
+(LESS)","BV-502,504,513(H2 TT 공급부 P&F), BV-507(ACTIVATION OUT), BV-306(COLD BOX P&F) 닫힘 실패",설비 급속 과냉각으로 손상,정상운전시 조작 금지
+TEST_245,"LOW PRESS.
+(LESS)","BV-502,504,513(H2 TT 공급부 P&F), BV-507(ACTIVATION OUT), BV-306(COLD BOX P&F) 닫힘 실패",설비 급속 과냉각으로 손상,작업자 교차 확인
+TEST_246,"HIGH PRESS.
+(MORE)",COLD BOX 단열 파괴,LH2 기화 및 압력 증가,COLD BOX VACUUM SYSTEM
+TEST_247,"ADDED COMPONENT
+(AS WELL AS)",열교환기 내부 leak,He 배관 내 H2 혼입,ANALYZER를 이용한 정기적 샘플링
+TEST_248,"HIGH PRESS.
+(MORE)",레귤레이터 세팅 오류(고압) 공급측에서 높게 공급,치환 불충분,"파열판 RD-701,702 (S.P. 10.45 barA) (T-203)"
+TEST_249,"HIGH TEMP.
+(MORE)",COLD BOX 열교환기(HX-100A/B)의 LN2 공급 저하,H2 액화 실패,TE/TI-306 감지 FCV-301 제어 inter-lock (LN2 라인)
+TEST_250,"HIGH TEMP.
+(MORE)",외부 화재,설비 손상,인슐레이션
+TEST_251,"NO/LOW FLOW
+(NONE/LESS)","He 압축기(CO-201A/B) 전단 
+DUST FILLTER #100 막힘",He 압축기(CO-201A/B) 손상,주기적 교체
+TEST_252,"HIGH TEMP.
+(MORE)",COLD BOX 단열 파괴,냉동 정체,진공 gauge
+TEST_253,"LOW PRESS.
+(LESS)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(낮게 셋팅)",gassing-up 실패,PG-501
+TEST_254,"SAFETY
+(OTHER)",저장탱크의 온도 변화에 대한 재료의 신축흡수조치,온도 차에 의한 손상,구조해석 실시
+TEST_255,"SAFETY
+(OTHER)","진공단열 파괴시 인지 미흡에 
+따른 위험","서서히 과압 형성으로 
+설비 손상",현장 진공 gauge
+TEST_256,"HIGH FLOW
+(MORE)",FCV-501 조절 실패 (높게 셋팅),GH2 불충분한 액화,"PT-503,504"
+TEST_257,"HIGH PRESS.
+(MORE)",He 압축기(CO-201A/B)의 기동시 over shoot & PCV-202 열림 실패 동시 발생,PSV 작동으로 압축기 Oil 외부 누출,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_258,"NO/LOW FLOW
+(NONE/LESS)",BV-508(LH2 저장탱크 연결 라인) 닫힘 실패,COLD BOX 열교환기 과냉각 및 손실,작업 전 밸브 확인
+TEST_259,"LOW PRESS.
+(LESS)",밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,작업 전 leak 확인
+TEST_260,"BACK FLOW
+(REVERSE)",LH2 단열 이중배관 및 LH2 저장탱크의 단열 파괴,배관 손상,LH2 저장탱크 비상 vent
+TEST_261,"SAFETY
+(OTHER)",LN2 공정에서 기화하여 GN2 공급,배관 내 수분 응결,LN2 에서 GN2 공급 방식의 미결정
+TEST_262,"SAFETY
+(OTHER)",수소 P&F 측 역류,수소 외부 누출,Q 커플링 시 공기유입 제거 방안 (HST 문의)
+TEST_263,"HIGH TEMP.
+(MORE)",외부 화재,H2 액화 불량,화재 감지기
+TEST_264,"NO/LOW FLOW
+(NONE/LESS)","오일 필터(OR-201,202) 막힘 / 차압 발생 (불순물 퇴적)",He 압력 상승,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_265,"ADDED COMPONENT
+(AS WELL AS)",P&F 체결시 이물질 혼입,purge 시간 지연,DUST FILLTER
+TEST_266,"ADDED COMPONENT
+(AS WELL AS)",열교환기 내부 leak,He 배관 내 H2 혼입,PT-404
+TEST_267,"SAFETY
+(OTHER)",수소가스 라인과 질소 공급 라인의 복잡화,작업 실수 및 관리 실수,화재감지시스템
+TEST_268,"SAFETY
+(OTHER)",불필요한 BY-PASS line 구성(CV-401),라인 복잡화,"PT-401,403 차압 확인"
+TEST_269,"NO/LOW FLOW
+(NONE/LESS)","XV-607(GN2 Activation in), XV-401(COLD BOX 후단), XV-503(TT 공급부) 열림 실패",불충분한 purge,시운전 확인
+TEST_270,"NO/LOW FLOW
+(NONE/LESS)",COLD BOX 전단부 밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,작업 전 leak 확인
+TEST_271,"BACK FLOW
+(REVERSE)",쿨다운 시 XV-801 (T-204 vent) 열림 실패 또는 미개방,전단 기체 배관으로 액체수소 역류 및 배관 내 기화,"PSV-605,603,604(S.P. 3 barA) (LH2 저장탱크 열결배관)"
+TEST_272,"HIGH TEMP.
+(MORE)","T-202 제어이상 불충분 감압 
+(성능 저하)",저압부측 손상,turbine 입구 측 valve 제어
+TEST_273,"LOW TEMP.
+(LESS)",H2 공급량 감소,H2 동결 고체화,FT-501 감지 FCV-501 제어 inter-lock (H2 TT 공급부)
+TEST_274,"NO/LOW FLOW
+(NONE/LESS)",공급측에서 불충분한 공급,치환 지연,완공검사 시 테스트
+TEST_275,"LOW TEMP.
+(LESS)","인입 측 온도 조절 실패
+(열교환기 온도 조절 실패)","촉매 활성화 지연 및 불량
+(50도 이하시)","TE/TI-503,502"
+TEST_276,"WRONG AMOUNT
+(PART OF)",PCV-205 닫힘 실패,냉동 능력 저하,Normal Close
+TEST_277,"HIGH PRESS.
+(MORE)",단열성능 저하 및 탱크 진공 파괴,탱크 내 과압,"PSV-701,702,703
+RD-7-1,7-2"
+TEST_278,"NO/LOW FLOW
+(NONE/LESS)",COLD BOX 전단부 밸브/배관 연결부 및 용접부 등 leak,COLD BOX 열교환기 과냉각,H2 가스감지기
+TEST_279,"WRONG COMPONENT
+(OTHER THAN)",작업자 실수로 질소퍼징 공정 없이 GH2/LH2 공급,수소 손실,H2 가스감지기
+TEST_280,"LOW PRESS.
+(LESS)",GBV-803 (T-204 LH2 OUTLET) 닫힘 실패,GH2 대기 누출,H2 가스감지기
+TEST_281,"WRONG COMPONENT
+(OTHER THAN)",LN2 기화불량으로 LN2 공급,촉매 활성화 불능,열교환 공정 설치
+TEST_282,"NO LEVEL
+(NONE)",GBV-803 (T-204 H2 OUTLET) 닫힘 실패 또는 필링 중 개방,LH2 저장 실패,화재감지시스템
+TEST_283,"WRONG COMPONENT
+(OTHER THAN)",용접 후 배관 cleaning 불량,valve 손상,시공시 확인
+TEST_284,"HIGH TEMP.
+(MORE)",외부 화재,설비 파손,화재감지시스템
+TEST_285,"HIGH FLOW
+(MORE)",He 압축기(CO-201A/B) 후단부 밸브/배관 연결부 및 용접부 등 leak,He 누출,운전시 leak 확인
+TEST_286,"NO/LOW FLOW
+(NONE/LESS)",He 압축기(CO-201A/B) 전단부 밸브/배관 연결부 및 용접부 등 leak,압력 저하,"PCV-203 열림 로직으로 
+BUT-201에서 압력 공급"
+TEST_287,"SAFETY
+(OTHER)",탱크의 장방형 구조,실린더형 구조가 아님에 따른 사항,관련 분야의 해외 표준을 근거로 하여 내조의 지지구조물 구조 설계
+TEST_288,"HIGH PRESS.
+(MORE)",XV-802 (T-204 PBU 라인) 닫힘 실패 또는 개방,"LH2 저장탱크(T-203,304)에서 액화수소 플랜트(COLD BOX)로 역류","PSV-803 (S.P. 10 barA) 
+(T-204)"
+TEST_289,"NO/LOW FLOW
+(NONE/LESS)",밸브/배관 연결부 및 용접부 등 leak,He 누출,운전 중 leak 확인
+TEST_290,"NO/LOW FLOW
+(NONE/LESS)",ADSORBER 막힘,He 공급 저하,BY-PASS (XV-303 open)
+TEST_291,"HIGH PRESS.
+(MORE)",COLD BOX 열교환기(HX-100A/B)의 LN2 공급 저하,H2 액화 실패,FT-301 (LN2 라인)
+TEST_292,"LOW PRESS.
+(LESS)",작업자의 실수로 PRV-501(502) 셋팅 오류(낮게 셋팅),COLD BOX 열교환기 과냉각,"PT-501,502"
+TEST_293,"NO/LOW FLOW
+(NONE/LESS)","BV-502,504,513(H2 TT 공급부 P&F), BV-507(ACTIVATION OUT), BV-306(COLD BOX P&F) 닫힘 실패","ACTIVATION OUT 라인 
+GH2 대기 누출",정상운전시 조작 금지
+TEST_294,"SAFETY
+(OTHER)",촉매가 배관 내로 유입됨,촉매 손실,COLD BOX 열교환기 내부 FILTER
+TEST_295,"HIGH PRESS.
+(MORE)","LH2 저장탱크(T-203,204) 및 단열 이중배관의 단열성능 저하 및 탱크 진공 파괴",저장탱크 내 LH2 기화로 인하여 과압이 형성되어 저장탱크 손상,"파열판 RD-701,702 (S.P. 10.45 barA) (T-203)"
+TEST_296,"HIGH FLOW
+(MORE)",공급측에서 과공급,필링 시 overflow,TRYCOCK
+TEST_297,"LOW PRESS.
+(LESS)","GH2 튜브트레일러 잔량 부족 
+및 교체 지연",COLD BOX 열교환기 과냉각,PT-501
+TEST_298,"LOW PRESS.
+(LESS)",상온 고압부 밸브/배관 연결부 및 용접부 등 leak,He turbo-expander 구동 정지 (베어링 가스 공급 불가),비상시 베어링 가스 공급용 He 봄베 사용
+TEST_299,"NO/LOW FLOW
+(NONE/LESS)",XV-206 (He 압축부) 열림 실패,냉동 공정 불가,Normal Open
+TEST_300,"NO/LOW FLOW
+(NONE/LESS)","XV-607(GN2 Activation in), XV-401(COLD BOX 후단), XV-503(TT 공급부) 열림 실패",purge 시간 지연,시운전 확인
+TEST_301,"LOW TEMP.
+(LESS)","옥외 설치에 따른 혹한기
+(영하 온도 노출)",압축기 Oil 점도 증가,냉각수 부동액 사용
+TEST_302,"HIGH PRESS.
+(MORE)","GBV-xxx,202,206 (He 상온 고압라인) 열림 실패",He 압력 상승,"PSV-201,203,206
+(S.P. 10.9 barA)"
+TEST_303,"HIGH FLOW
+(MORE)",공급측에서 과공급,필링 시 overflow,방류둑
+TEST_304,"NO/LOW FLOW
+(NONE/LESS)","GH2 튜브트레일러 잔량 부족 
+및 교체 지연",COLD BOX 열교환기 과냉각,GH2 튜브트레일러 교체 확인 
+TEST_305,"NO/LOW FLOW
+(NONE/LESS)","BV-502,504,514,515, 516,517,507 열림 실패",불충분한 purge,FT-501
+TEST_306,"WRONG 
+COMPONENT
+(OTHER THAN)",밸브 오조작으로 GN2 공급,쿨다운 실패,"TI-603,304"
+TEST_307,"SAFETY
+(OTHER)","LH2 저장탱크(T-203,204) 후단 배관 OUTLET 측에 수소공급시스템 연결 예정",수소공급시스템 연결 시 LH2 저장탱크 후단 OUTLET은 수소공급시스템의 공급부가 됨,보호구 착용
+TEST_308,"WRONG COMPONENT
+(OTHER THAN)","vent 부 이물질 혼입
+(PSV 부 포함)",GH2 벤트관으로 방출 손실,개별 PSV 대기 vent
+TEST_309,"HIGH FLOW
+(MORE)",공정 전단부 과유량/과유속 공급,냉동 효율 저하,FT-201 (AB-201 후단)
+TEST_310,"NO/LOW FLOW
+(NONE/LESS)",XV-206 (He 압축부) 열림 실패,냉동 공정 불가,Fail Close
+TEST_311,"LOW PRESS.
+(LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 세팅값보다 낮게 감압",치환 지연 또는 불가,압력조절밸브 후단 압력계
+TEST_312,"NO/LOW FLOW
+(NONE/LESS)",He 압축기(CO-201A/B) 냉각수/오일 공급 저하 또는 공급 중단,압축 효율 저하,"압축기 온도 상승 감지 
+inter-lock 압축기 정지
+(95도)"
+TEST_313,"NO/LOW FLOW
+(NONE/LESS)","CV-501,502,503,504 열림 실패",purge 불가,작동상태 육안 확인
+TEST_314,"NO/LOW FLOW
+(NONE/LESS)",전단부 밸브/배관 연결부 및 용접부 등 leak,GN2 누출,작업 전 leak 확인
+TEST_315,"HIGH FLOW
+(MORE)","GBV-203,204,205 (AB-201) 닫힘 실패",He 누출,작업자 교차 확인
+TEST_316,"SAFETY
+(OTHER)",내조/외조 과압안전장치,과압 발생시 과압 방출 불가로 폭발,"내조 파열판 RD-701,702 (801,802) "
+TEST_317,"SAFETY
+(OTHER)",누출 등 사고발생시 위험성에 따른 설비의 배치,사고 발생시 주변 피해,방류둑(벽) 설치
+TEST_318,"HIGH FLOW
+(MORE)",공급측에서 과공급,쿨다운 시 설비 thermal shock,"TI-701,702,703,704,705,706 (T-203 내부)"
+TEST_319,"SAFETY
+(OTHER)",탱크의 장방형 구조,실린더형 구조가 아님에 따른 사항,응력해석 등에 의한 안전성 확보
+TEST_320,"WRONG COMPONENT
+(OTHER THAN)",작업자 실수로 LN2 공급,수소 치환 불가,배관 상태 육안 확인
+TEST_321,"SAFETY
+(OTHER)",Q 커플링 시 공기유입,호스 내 공기 퍼지 미실시 경우 배관 내 공기(산소) 유입,Q 커플링 시 공기유입 제거 방안 (HST 문의)
+TEST_322,"HIGH PRESS.
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)","서서히 과압 형성으로 
+설비 손상",PT-502 감지로 XV-501 차단 inter-lock (H2 TT 공급부)
+TEST_323,"HIGH TEMP.
+(MORE)",He 라인 cycle 성능 저하,H2 액화 불충분,He line 온도 감지
+TEST_324,"LOW PRESS.
+(LESS)",GBV-xxx (He 압축기 인입부) 불완전 개방,냉동 효율 저하,Normal Open
+TEST_325,"HIGH PRESS.
+(MORE)",BOG 대량 발생,단열 이중배관 및 LH2 저장탱크 내 LH2 기화로 인하여 과압이 형성되어 단열 이중배관 및 LH2 저장탱크 손상,"PSV-801,802 (S.P. 10 barA) (T-204)"
+TEST_326,"NO/LOW FLOW
+(NONE/LESS)",공정 전단부 저유량/저유속 공급,냉동 효율 저하,"PCV-202 열림 로직으로 
+BUT-201로 유입(10.8 barA)"
+TEST_327,"WRONG COMPONENT
+(OTHER THAN)","vent 부 이물질 혼입
+(PSV 부 포함)",불충분한 gassing-up,개별 PSV 대기 vent
+TEST_328,"HIGH FLOW
+(MORE)",He 압축기(CO-201A/B) 후단부 밸브/배관 연결부 및 용접부 등 leak,냉동 능력 저하,운전시 leak 확인
+TEST_329,"NO/LOW FLOW
+(NONE/LESS)","BV-305(COLD BOX 전단), BV-507(ACTIVATION OUT) 열림 실패",불충분한 purge,시운전 확인
+TEST_330,"NO/LOW FLOW
+(NONE/LESS)",DUST FILLTER 막힘,COLD BOX 열교환기 과냉각,PG-501
+TEST_331,"NO/LOW FLOW
+(NONE/LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,작동 공압 점검
+TEST_332,"ADDED COMPONENT
+(AS WELL AS)",용접 후 배관 cleaning 불량,purge 시간 지연,DUST FILLTER
+TEST_333,"LOW PRESS.
+(LESS)","He 압축기(CO-201A/B) 전단 
+DUST FILLTER #100 막힘",He 압축기(CO-201A/B) 손상,비상시 베어링 가스 공급용 He 봄베 사용
+TEST_334,"NO/LOW FLOW
+(NONE/LESS)",BV-305(COLD BOX) 열림 실패,압력 저하,작업자 교차 확인
+TEST_335,"NO/LOW FLOW
+(NONE/LESS)","XV-501,503, PRV-501(502), FCV-501(H2 TT 공급부), PCV-301, XV-401(COLD BOX) 열림 실패 (자동밸브)",설비 급속 과냉각으로 손상,"PT-501,502"
+TEST_336,"SAFETY
+(OTHER)",H2 순도 문제성,H2 수소 품질 저하,주기적 샘플링 품질검사
+TEST_337,"ADDED COMPONENT
+(AS WELL AS)","작업자 실수로 튜브트레일러 연결부 BV-501,503 개방",배관 내 산소와 수소 혼합,질소 퍼지시 GH2 튜브트레일러 호스 연결상태 및 밸브 확인 후 실시
+TEST_338,"NO/LOW FLOW
+(NONE/LESS)",DUST FILLTER 막힘,gassing-up 시간 지연,FILLTER 교체
+TEST_339,"HIGH PRESS.
+(MORE)",He 압축기(CO-201A/B)의 기동시 over shoot & PCV-202 열림 실패 동시 발생,PSV 작동으로 압축기 Oil 외부 누출,"PCV-202 열림 로직으로 
+BUT-201로 유입(10.8 barA)"
+TEST_340,"HIGH PRESS.
+(MORE)",He 압축기(CO-201A/B)의 기동시 over shoot & PCV-202 열림 실패 동시 발생,PSV 작동으로 압축기 Oil 외부 누출,"PSV-201,203,206
+(S.P. 10.9 barA)"
+TEST_341,"HIGH PRESS.
+(MORE)",레귤레이터 세팅 오류(고압) 공급측에서 높게 공급,치환 불충분,"PSV-703,701,702 (S.P. 10 barA) (T-203)"
+TEST_342,"NO/LOW FLOW
+(NONE/LESS)",COLD BOX 전단부 밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,작업 전 leak 확인
+TEST_343,"HIGH PRESS.
+(MORE)",인입측 압력 상승,냉동 공정 배관 및 장치 손상,PT-209 감지 PCV-204 개방 vent inter-lock
+TEST_344,"LOW TEMP.
+(LESS)",잘못된 라인 사용으로 LN2 공급,치환 불가,배관 상태 육안 확인
+TEST_345,"HIGH TEMP.
+(MORE)","옥외 설치에 따른 혹서기
+(40도 이상)",냉동 효율 저하,화재 감지기
+TEST_346,"HIGH LEVEL
+(MORE)",TRYCOCK 확인 실패,TRYCOCK을 통한 LH2 과다 누출,"LIC-801 (T-204) H, HH 알람"
+TEST_347,"NO/LOW FLOW
+(NONE/LESS)",BV-303 (COLD BOX 회수 후단) 열림 실패,냉동 공정 불가,FT-201 (AB-201 후단)
+TEST_348,"NO/LOW FLOW
+(NONE/LESS)","XV-301,302 (ADSORBER) 열림 실패",냉동 공정 불가,Fail Close
+TEST_349,"HIGH FLOW
+(MORE)","GBV-201,212 (P&F port) 닫힘 실패 또는 공정중 개방",압축기 Oil 외부 누출,작업자 교차 확인
+TEST_350,"NO LEVEL
+(NONE)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,"TI-801,802,803,804,805,806 (T-204 내부)"
+TEST_351,"SAFETY
+(OTHER)",LH2와 극저온 빙결에 의한 주변 공기 중 빙결 산소 접촉,폭발 발생,저온 장갑 등 보호구
+TEST_352,"HIGH PRESS.
+(MORE)",PRV-501(502) 기능 오류(높게 작동),COLD BOX 열교환기 손상,"PSV-306,303(S.P. 3 barA) (COLD BOX)"
+TEST_353,"NO/LOW FLOW
+(NONE/LESS)","FCV-603,604(액라인) 열림 실패",GN2 치환 불가,HMI 상에서 확인
+TEST_354,"NO/LOW FLOW
+(NONE/LESS)","XV-501,503, PRV-501(502), FCV-501(H2 TT 공급부), PCV-301, XV-401(COLD BOX) 열림 실패 (자동밸브)",불충분한 gassing-up,PT-501
+TEST_355,"NO/LOW FLOW
+(NONE/LESS)",P&F port 체결 불량 및 이탈,GN2 누출,작업 전 확인
+TEST_356,"NO/LOW FLOW
+(NONE/LESS)","GBV-808,807,806,802 (T-204) 열림 실패",수분 및 산소의 제거 불가,작업전 밸브 개폐 상태 확인
+TEST_357,"HIGH FLOW
+(MORE)",작업자 실수로 인입부 control valve 조절 실패,질소 손실(경제적 손실),"인입부 온도, 압력 확인"
+TEST_358,"LOW PRESS.
+(LESS)",밸브/배관 연결부 및 용접부 등 leak,GN2 누출,작업 전 leak 확인
+TEST_359,"HIGH FLOW
+(MORE)",인입부 과유량 공급,질소 손실(경제적 손실),"인입부 온도, 압력 확인"
+TEST_360,"NO/LOW FLOW
+(NONE/LESS)",DUST FILLTER 막힘,COLD BOX 열교환기 과냉각,polishing(clean) 배관 사용
+TEST_361,"LOW PRESS.
+(LESS)",FCV-501 조절 실패 (낮게 셋팅),purge 시간 지연,PT-504
+TEST_362,"LOW PRESS.
+(LESS)",LOW FLOW 참조,치환 지연,"TI-603,304"
+TEST_363,"LOW PRESS.
+(LESS)",PRV-501 불완전 개방,purge 시간 지연,"PT-502,503,504"
+TEST_364,"NO LEVEL
+(NONE)",GBV-803 (T-204 H2 OUTLET) 닫힘 실패 또는 필링 중 개방,배관 및 누출부위 동결 또는 저온취성 발생 가능,방류둑
+TEST_365,"HIGH TEMP.
+(MORE)",He 압축기(CO-201A/B) 냉각수 온도 상승,냉동 효율 저하,CHILLER
+TEST_366,"HIGH TEMP.
+(MORE)","LH2 저장탱크(T-203,204) 및 단열 이중배관의 단열성능 저하",단열 이중배관 및 LH2 저장탱크 내 LH2 기화 BOG 대량 발생,"TI-801,802,803,804,805,806 (T-204 내부)"
+TEST_367,"NO/LOW FLOW
+(NONE/LESS)",He 압축기(CO-201A/B) 냉각수/오일 공급 저하 또는 공급 중단,압축기 온도 상승,"압축기 온도 상승 감지 
+inter-lock 압축기 정지
+(95도)"
+TEST_368,"HIGH TEMP.
+(MORE)",GH2 공급량 증가,H2 액화 실패,FT-501 감지 FCV-501 제어 inter-lock (H2 TT 공급부)
+TEST_369,"WRONG 
+AMOUNT",XV-606 개방,배관 외부 수분 응결,thermal stress 검토 설계
+TEST_370,"ADDED COMPONENT
+(AS WELL AS)","배관 내 용접 팁, 용접 시 불순물 잔류",수소 공급 시 수소 반응 가능,배관 세척 후 용접
+TEST_371,"NO/LOW FLOW
+(NONE/LESS)",밸브/배관 연결부 및 용접부 등 leak,치환 불충분,"용접부 검사, leak 테스트"
+TEST_372,"NO/LOW FLOW
+(NONE/LESS)",COLD BOX 전단부 밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,H2 가스감지기
+TEST_373,"HIGH TEMP.
+(MORE)","설치 위치에 따른 혹서기 
+직사광선 (40도 이상 고온 노출)",이상 없음,"직사광선 보호처리
+(배관 인슐레이션)"
+TEST_374,"LOW PRESS.
+(LESS)",작업자의 실수로 PRV-501(502) 셋팅 오류(낮게 셋팅),설비 급속 과냉각으로 손상,H2 line 및 He line 온도 감지
+TEST_375,"HIGH PRESS.
+(MORE)",COLD BOX 단열 파괴,냉동 정체,진공 gauge
+TEST_376,"HIGH PRESS.
+(MORE)",XV-802 (T-204 PBU 라인) 닫힘 실패 또는 개방,"LH2 저장탱크(T-203,304)에서 액화수소 플랜트(COLD BOX)로 역류","PSV-605,603,604(S.P. 3 barA) (LH2 저장탱크 열결배관)"
+TEST_377,"NO/LOW FLOW
+(NONE/LESS)",밸브/배관 연결부 및 용접부 등 leak,GN2 누출로 인한 손실,완공검사 시 테스트
+TEST_378,"HIGH PRESS.
+(MORE)","He 압축기(CO-201A/B) 후단 
+DUST FILLTER #100 막힘",흡수기(AB-201) 손상,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_379,"HIGH TEMP.
+(MORE)",불충분한 쿨다운으로 배관 및 탱크 LH2 공급 시 다량 기화,LH2 저장 지연 또는 실패,"TI-603,604 (LH2 저장탱크 연결배관)"
+TEST_380,"HIGH PRESS.
+(MORE)","T-201 제어이상 불충분 감압 
+(성능 저하)",T-202 등 저압부측 손상,turbine 입구 측 valve 제어
+TEST_381,"LOW PRESS.
+(LESS)","GBV-808,807,806,802 (T-204) 부분 개방",수분 및 산소의 제거 불량,밸브 이상 발견시 교체
+TEST_382,"LOW PRESS.
+(LESS)",GH2 튜브트레일러 압력조절밸브 세팅 오류(저압),치환 지연,GH2 튜브트레일러 압력계
+TEST_383,"SAFETY
+(OTHER)",실증 설비에 따른 저장탱크 내부의 온도 변화,내조 각부 및 높이의 온도 변화에 따른 안전성 확보 필요,내조의 각부에 온도 센서 설치 및 높이에 따른 온도 모니터링 확인
+TEST_384,"HIGH PRESS.
+(MORE)",PRV-501(502) 기능 오류(높게 작동),"단 시간 내 200bar 공급시 
+설비 손상",PT-303 감지로 PCV-301 (COLD BOX)으로 압력 감압
+TEST_385,"LOW PRESS.
+(LESS)",He 압축기(CO-201A/B) 성능 저하(노후),He turbo-expander 구동 정지 (베어링 가스 공급 불가),비상시 베어링 가스 공급용 He 봄베 사용
+TEST_386,"HIGH PRESS.
+(MORE)",쿨다운 시 XV-801 (T-204 vent) 열림 실패 또는 미개방,쿨다운 실패 및 LH2 필링 불가,"파열판 RD-701,702 (S.P. 10.45 barA) (T-203)"
+TEST_387,"LOW PRESS.
+(LESS)","PSV-501,502,504,505(H2 TT 공급부), PSV-306,303(COLD BOX), PSV-605,603,604(LH2 저장탱크 연결배관) 닫힘 실패",COLD BOX 열교환기 과냉각,"BV-521,522,524,525 열림"
+TEST_388,"HIGH PRESS.
+(MORE)",공정 전단부 과압 공급,냉동 효율 저하,"PSV-302 (S.P. 3 bar)
+(He 저압 회수부)"
+TEST_389,"SAFETY
+(OTHER)",수소 저장탱크 과압,과압으로 인한 저장탱크 파손,RD-7-3
+TEST_390,"SAFETY
+(OTHER)","LH2 저장탱크(T-203,204) 후단 배관 OUTLET 측에 수소공급시스템 연결 예정",GBV-703 (T-203) 또는 GBV-803 (T-204) 닫힘 실패 또는 필링 중 개방,보호구 착용
+TEST_391,"NO/LOW FLOW
+(NONE/LESS)","He 압축기(CO-201A/B) 후단 
+DUST FILLTER #100 막힘",He 압력 상승,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_392,"HIGH LEVEL
+(MORE)",LIC-801 (T-204) 측정 오류 또는 측정 실패,과충전에 의한 LH2 Overflow로 외부 누출,LG-701 (T-203)
+TEST_393,"SAFETY
+(OTHER)",환영공간 진공 배관을 통한 단열재 진공펌프로 혼입,진공 펌프 손상,글래스 버블(3M사) 단열재 충진
+TEST_394,"LOW PRESS.
+(LESS)","CV-501,503 열림 실패",LH2 정상운전 공정 실패,정격 제품 사용
+TEST_395,"HIGH PRESS.
+(MORE)","FCV-603,604 (LH2 저장탱크 연결배관) 세팅값보다 높게 공급 또는 전량 개방",단시간 내 GH2 튜브트레일러의 200bar 공급시 설비 배관 손상,"PSV-606 (S.P. 10.6 barA), 601,602 (S.P. 10.9 barA)"
+TEST_396,"HIGH TEMP.
+(MORE)","T-201 제어이상 불충분 감압 
+(성능 저하)",T-202 등 저압부측 손상,turbine 입구 측 valve 제어
+TEST_397,"HIGH LEVEL
+(MORE)",LIC-701 측정 실패,액화질소 하중에 의한 손상,TRYCOCK으로 확인
+TEST_398,"NO/LOW FLOW
+(NONE/LESS)",저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,수소 치환 불충분으로 질소 잔존,"용접부 검사, leak 테스트"
+TEST_399,"HIGH TEMP.
+(MORE)",COLD BOX 진공 파괴,H2 액화 실패,COLD BOX VACUUM SYSTEM
+TEST_400,"WRONG COMPONENT
+(OTHER THAN)","작업자 실수로 GN2 또는 LN2 공급 (XV-607,606 동시 개방)",배관내 GN2/LN2가 응결하여 배관 막힘 또는 손상,PSV-606 (S.P. 10.6barA)
+TEST_401,"HIGH TEMP.
+(MORE)",외부 화재,화재 폭발,화재감지시스템
+TEST_402,"HIGH FLOW
+(MORE)",후단부 밸브/배관 연결부 및 용접부 등 leak,GN2 누출,작업 전 leak 확인
+TEST_403,"HIGH TEMP.
+(MORE)",He 압축기(CO-201A/B) 냉각수/오일 공급 저하 또는 공급 중단,He 압축기(CO-201A/B) 손상,"압축기 온도 상승 감지 
+inter-lock 압축기 정지
+(95도)"
+TEST_404,"HIGH FLOW
+(MORE)",공급측에서 과공급,쿨다운 시 설비 thermal shock,"LIC-701, LG-701 (T-203)"
+TEST_405,"LOW TEMP.
+(LESS)","옥외 설치에 따른 혹한기
+(영하 온도 노출)",압축기 성능 저하,"냉각수 온도 조상 기능
+(BY-PASS)"
+TEST_406,"NO LEVEL
+(NONE)",배관 단열 파괴로 LN2 공급 시 배관 내 기화,탱크 및 배관 내 압력 상승,조작 확인
+TEST_407,"LOW PRESS.
+(LESS)",BV-508(LH2 저장탱크 연결 라인) 닫힘 실패,COLD BOX 열교환기 과냉각 및 손실,작업 전 밸브 확인
+TEST_408,"SAFETY
+(OTHER)",과도한 BOG 발생,내조 과압 발생,과도한 BOG 발생시 PSV 및 벤트하여 안전하게 처리
+TEST_409,"NO LEVEL
+(NONE)",LIC-701 측정 실패,레벨 미인지,"TI-705,706"
+TEST_410,"HIGH TEMP.
+(MORE)",외부 화재,설비 파손,화재감지시스템
+TEST_411,"NO/LOW FLOW
+(NONE/LESS)",저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,완공검사 시 테스트
+TEST_412,"HIGH TEMP.
+(MORE)",COLD BOX 단열 파괴,BACK FLOW 발생,진공 gauge
+TEST_413,"SAFETY
+(OTHER)",T-201 후단과 T-202 전단 사이 압력 상승 및 고압 HE 발생,과압배출 불가,XV-208을 통한 긴급 벤트
+TEST_414,"HIGH TEMP.
+(MORE)",단열성능 저하 및 탱크 진공 파괴,탱크 내 과압,"PSV-701,702,703
+RD-7-1,7-2"
+TEST_415,"LOW PRESS.
+(LESS)",GBV-xxx (He 압축기 인입부) 불완전 개방,냉동 효율 저하,GMP-201 제어 로직
+TEST_416,"NO/LOW FLOW
+(NONE/LESS)",GH2 튜브트레일러 체결 불량,GH2 대기 누출,작업자 교차 확인
+TEST_417,"HIGH PRESS.
+(MORE)",XV-802 (T-204 PBU 라인) 닫힘 실패 또는 개방,"LH2 저장탱크(T-203,304)에서 액화수소 플랜트(COLD BOX)로 역류",HMI 상에서 확인
+TEST_418,"HIGH PRESS.
+(MORE)","오일 필터(OR-201,202) 막힘 / 차압 발생 (불순물 퇴적)",He 압축기(CO-201A/B) 손상,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_419,"HIGH TEMP.
+(MORE)",He 압축기(CO-201A/B) 냉각수/오일 공급 저하 또는 공급 중단,냉동 효율 저하,TE/TI-203
+TEST_420,"HIGH LEVEL
+(MORE)",LIC-701 (T-203) 측정 오류 또는 측정 실패,LH2 저장탱크 내 액위(레벨) 인지 불가,TRYCOCK으로 확인
+TEST_421,"HIGH PRESS.
+(MORE)",레귤레이터 세팅 오류(고압) 공급측에서 높게 공급,계측기 파손,"PSV-606 (S.P. 10.6 barA), 601,602 (S.P. 10.9 barA)"
+TEST_422,"LOW PRESS.
+(LESS)",FCV-501 조절 실패 (낮게 셋팅),COLD BOX 열교환기 과냉각,"PT-503,504"
+TEST_423,"HIGH FLOW
+(MORE)",FCV-501 조절 실패 (높게 셋팅),설비 내부 압력 상승,FT-501
+TEST_424,"NO/LOW FLOW
+(NONE/LESS)",He 압축기(CO-201A/B) 성능 저하(노후),냉동 능력 저하,"PT-209,201 교차 확인"
+TEST_425,"NO/LOW FLOW
+(NONE/LESS)","He 압축기(CO-201A/B) 후단 
+DUST FILLTER #100 막힘",He 압력 상승,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_426,"SAFETY
+(OTHER)",누출 등 사고발생시 위험성에 따른 설비의 배치,사고 발생시 주변 피해,주변 보호시설 없는 부지에 설치
+TEST_427,"HIGH LEVEL
+(MORE)",LH2 저장량 작업자 인지 실패,LH2 외부 누출로 인한 화재/폭발,"LIC-701 (T-203) H, HH 알람"
+TEST_428,"LOW PRESS.
+(LESS)",GH2 튜브트레일러 비어있음,치환 불가,GH2 튜브트레일러 2대 운영
+TEST_429,"NO/LOW FLOW
+(NONE/LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,HMI 상에서 확인
+TEST_430,"SAFETY
+(OTHER)",탱크의 장방형 구조,실린더형 구조가 아님에 따른 사항,AC111에 의해 설계 반영 가능한 형태
+TEST_431,"LOW PRESS.
+(LESS)",공정 전단부 저압 공급,냉동 효율 저하,FT-201 (AB-201 후단)
+TEST_432,"HIGH FLOW
+(MORE)","XV-606,607 동시 닫힘 실패",LH2 기화 및 압력 증가,GN2 line PSV
+TEST_433,"NO/LOW FLOW
+(NONE/LESS)",전단부 밸브/배관 연결부 및 용접부 등 leak,COLD BOX 내부 누출,시공시 leak test
+TEST_434,"NO/LOW FLOW
+(NONE/LESS)",DUST FILLTER 막힘,COLD BOX 열교환기 과냉각,"PT-501,502 차압 확인"
+TEST_435,"HIGH PRESS.
+(MORE)","FCV-603,604 (LH2 저장탱크 연결배관) 세팅값보다 높게 공급 또는 전량 개방",단시간 내 GH2 튜브트레일러의 200bar 공급시 설비 배관 손상,"PSV-605,603,604(S.P. 3 barA) (LH2 저장탱크 열결배관)"
+TEST_436,"LOW PRESS.
+(LESS)",BV-305(COLD BOX) 열림 실패,압력 저하,작업자 교차 확인
+TEST_437,"HIGH PRESS.
+(MORE)",작업자 실수로 질소 라인 밸브 대신 수소 라인 밸브 공급,배관 내 산소와 수소 혼합,"PSV 501,502,504,505"
+TEST_438,"NO/LOW FLOW
+(NONE/LESS)",질소 용기 잔량 부족,purge 불가,PT-501
+TEST_439,"NO/LOW FLOW
+(NONE/LESS)","COLD BOX 열교환기
+(HX-101,102) 밸브/배관 연결부 및 용접부 등 leak",He 누출,운전 중 leak 확인
+TEST_440,"HIGH TEMP.
+(MORE)",He 압축기(CO-201A/B) 냉각수/오일 공급 저하 또는 공급 중단,냉동 효율 저하,TI-204
+TEST_441,"HIGH TEMP.
+(MORE)",COLD BOX 단열 파괴,LH2 기화 및 압력 증가,COLD BOX VACUUM SYSTEM
+TEST_442,"LOW PRESS.
+(LESS)","BV-502,504,513(H2 TT 공급부 P&F), BV-507(ACTIVATION OUT), BV-306(COLD BOX P&F) 닫힘 실패",COLD BOX 열교환기 과냉각,H2 가스감지기
+TEST_443,"SAFETY
+(OTHER)",액체수소 하중 계산시 밀도는 70.8 kg/m3(1기압 기준)을 사용,저장탱크 실증시 안전율 상향조정하기 위한 노력 필요,보수적인 안전율을 확보하기 위해 액체수소 밀도 71 kg/m3 을 적용
+TEST_444,"HIGH LEVEL
+(MORE)",TRYCOCK 확인 실패,LH2 누출 손실,수소감지시스템
+TEST_445,"HIGH TEMP.
+(MORE)",외부 화재,냉동 효율 저하,화재 감지기
+TEST_446,"HIGH TEMP.
+(MORE)",불충분한 쿨다운으로 배관 및 탱크 LH2 공급 시 다량 기화,GH2 벤트관으로 방출 손실,LIC-801 (T-204) 알람
+TEST_447,"HIGH FLOW
+(MORE)","XV-606,607 동시 닫힘 실패","공정 외 배관(GN2/LN2) 
+LH2 가스 유입",작업 전 밸브 확인
+TEST_448,"HIGH PRESS.
+(MORE)","FCV-603,604 (LH2 저장탱크 연결배관) 세팅값보다 높게 공급 또는 전량 개방",단시간 내 GH2 튜브트레일러의 200bar 공급시 설비 배관 손상,"파열판 RD-701,702 (S.P. 10.45 barA) (T-203)"
+TEST_449,"SAFETY
+(OTHER)",극저온 설비 탱크 등의 단열성능 유지,과압 발생 및 폭발,탱크 환형공간 진공게이지를 이용한 진공도(10-3 -> 10-6 ~ 10-7 torr) 상시 확인
+TEST_450,"NO/LOW FLOW
+(NONE/LESS)",FCV-401 열림 실패,냉동 공정 불가,Fail Close
+TEST_451,"NO/LOW FLOW
+(NONE/LESS)","GBV-807,808 (T-204) 열림 실패 또는 미개방",쿨다운 및 필링 실패,"TI-701,702,703,704,705,706 (T-203 내부)"
+TEST_452,"LOW PRESS.
+(LESS)",COLD BOX 전단부 밸브/배관 연결부 및 용접부 등 leak,GH2 대기 누출,작업 전 leak 확인
+TEST_453,"SAFETY
+(OTHER)",저장탱크 최소 비움(10%),과도한 BOG 발생시 과압 발생,TRYCOCK을 89.8% 위치에 설치
+TEST_454,"NO/LOW FLOW
+(NONE/LESS)",DUST FILLTER 막힘,purge 시간 지연,FILLTER 교체
+TEST_455,"LOW PRESS.
+(LESS)",상온 고압부 밸브/배관 연결부 및 용접부 등 leak,He 누출 가능,비상시 베어링 가스 공급용 He 봄베 사용
+TEST_456,"SAFETY
+(OTHER)",구간별 PSV의 압력이 서로 다름,하나의 vent 관을 통할 경우 차압 발생 가능,보호구 착용
+TEST_457,"NO/LOW FLOW
+(NONE/LESS)",XV-205 (COLD BOX 공급) 열림 실패,He 압력 상승,"압축기 자동 제어 
+inter-lock 압축기 정지"
+TEST_458,"LOW TEMP.
+(LESS)",catalyst 비활성화,H2 동결 고체화,COLD BOX 내 온도센서
+TEST_459,"WRONG COMPONENT
+(OTHER THAN)",He 압축기(CO-201A/B) 전단부 밸브/배관 연결부 및 용접부 등 leak,He 순도 저하(불순물 혼입) 가능,"PCV-203 열림 로직으로 
+BUT-201에서 압력 공급"
+TEST_460,"NO/LOW FLOW
+(NONE/LESS)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,"TI-701,702,703,704,705,706 (T-203 내부)"
+TEST_461,"LOW PRESS.
+(LESS)",DUST FILLTER 막힘,COLD BOX 열교환기 과냉각,"PT-501,502 차압 확인"
+TEST_462,"NO/LOW FLOW
+(NONE/LESS)",LH2 저장탱크 전단 밸브/배관 연결부 및 용접부 등 leak,쿨다운 및 필링 실패,완공검사 시 테스트
+TEST_463,"LOW PRESS.
+(LESS)",DUST FILLTER 막힘,COLD BOX 열교환기 과냉각,PG-501
+TEST_464,"NO/LOW FLOW
+(NONE/LESS)",인입부 저유량 공급,purge 시간 지연,시운전 확인
+TEST_465,"ADDED COMPONENT
+(AS WELL AS)","vent 부 이물질 혼입
+(PSV 부 포함)",불충분한 purge,개별 PSV 대기 vent
+TEST_466,"HIGH PRESS.
+(MORE)",PRV-501(502) 기능 오류(높게 작동),저장탱크의 vent로 H2 손실,PT-303 감지로 PCV-301 (COLD BOX)으로 압력 감압
+TEST_467,"SAFETY
+(OTHER)",LH2와 극저온 빙결에 의한 주변 공기 중 빙결 산소 접촉,폭발 발생,빙결 육안확인
+TEST_468,"HIGH PRESS.
+(MORE)","오일 필터(OR-201,202) 막힘 / 차압 발생 (불순물 퇴적)",He 압축기(CO-201A/B) 손상,"압축기 자체 PSV
+(S.P. 10.8 barA)"
+TEST_469,"LOW TEMP.
+(LESS)",catalyst 비활성화,H2 동결 고체화,COLD BOX 내 온도센서
+TEST_470,"NO/LOW FLOW
+(NONE/LESS)",GH2 튜브트레일러 체결 불량,GH2 대기 누출,작업자 교차 확인
+TEST_471,"HIGH PRESS.
+(MORE)","T-201 제어이상 불충분 감압 
+(성능 저하)",냉동 효율 저하,"PT-401,403 차압 확인"
+TEST_472,"NO LEVEL
+(NONE)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,"TI-603,604 (LH2 저장탱크 연결배관)"
+TEST_473,"SAFETY
+(OTHER)",액화수소 물성에 적합한 재료(온도 및 취성 등),재료의 파손,탱크 내조 STS 316L 사용
+TEST_474,"HIGH FLOW
+(MORE)","작업자의 실수로 
+PRV-501(502) 셋팅 오류(높게 셋팅)",설비 내부 압력 상승,고압 배관
+TEST_475,"WRONG COMPONENT
+(OTHER THAN)","COLD BOX 열교환기(HX-100A/B,101,102,103) 내부 leak",공정 배관 내 He 혼입,COLD BOX 열교환기 성능 test
+TEST_476,"NO/LOW FLOW
+(NONE/LESS)","GBV-807,808 (T-204) 열림 실패 또는 미개방",쿨다운 및 필링 실패,"TI-603,604 (LH2 저장탱크 연결배관)"
+TEST_477,"NO/LOW FLOW
+(NONE/LESS)","공급측에서 불충분한 공급
+(LH2 생산 지연)",쿨다운 및 필링 지연,COLD BOX 생산량 확인
+TEST_478,"NO/LOW FLOW
+(NONE/LESS)",DUST FILLTER 막힘,COLD BOX 열교환기 과냉각,FILLTER 교체
+TEST_479,"NO/LOW FLOW
+(NONE/LESS)","CV-501,503 열림 실패",LH2 정상운전 공정 실패,정격 제품 사용
+TEST_480,"NO LEVEL
+(NONE)","FCV-603,604 (LH2 저장탱크 연결배관) 열림 실패",쿨다운 및 필링 실패,"TI-701,702,703,704,705,706 (T-203 내부)"
+TEST_481,"HIGH PRESS.
+(MORE)",필링 시 GBV-702 (T-203 TRYCOCK) 열림 실패 또는 미개방,필링시 액위 확인 불가로 Overflow 발생,"LIC-701, LG-701 (T-203)"
+TEST_482,"HIGH PRESS.
+(MORE)",인입측 압력 상승,냉동 공정 배관 및 장치 손상,"PSV-201,203,206
+(S.P. 10.9 barA)"
+TEST_483,"HIGH FLOW
+(MORE)",FCV-501 조절 실패 (높게 셋팅),설비 내부 압력 상승,FT-501
+TEST_484,"LOW PRESS.
+(LESS)",DUST FILLTER 막힘,DUST FILLTER 후단 압력 저하,"PT-501,502 차압 확인"
+TEST_485,"LOW TEMP.
+(LESS)","옥외 설치로 인한 혹한기
+(영하 온도 노출)","촉매 활성화 지연 및 불량
+(50도 이하시)","TE/TI-503,502"
+TEST_486,"SAFETY
+(OTHER)",탱크 부속라인 중 불필요한 이중관 삭제 검토,설계 및 시공 비용 과다,TRYCOCK으로 확인
+TEST_487,"HIGH PRESS.
+(MORE)",작업자의 실수로 N2 공급량 셋팅 오류 (높게 셋팅),최대 7BAR로 이상 없음,배관 설계
+TEST_488,"WRONG 
+AMOUNT",작업자 실수로 GBV-717 개방,쿨다운 지연,조작 확인
+TEST_489,"HIGH TEMP.
+(MORE)",외부 화재,설비 파손,화재감지시스템
