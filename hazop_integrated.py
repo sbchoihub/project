@@ -1,10 +1,10 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-HAZOP Competition – 통합 베이스라인 스크립트 (희귀 클래스 안전 처리 버전)
+HAZOP Competition – 통합 베이스라인 스크립트 (희귀 클래스 안전 처리 버전 + 안전 저장)
 """
 
-import argparse, re
+import argparse, re, os
 import pandas as pd
 import numpy as np
 from scipy.sparse import hstack
@@ -106,7 +106,24 @@ def fit_models(X_train, y_train, X_test):
 
 
 # ------------------------------------------------
-# 4. 메인 실행
+# 4. 안전 저장 함수 (output 폴더 + 버전 넘버링)
+# ------------------------------------------------
+def save_with_versioning(df, out_path):
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+
+    base, ext = os.path.splitext(out_path)
+    final_path = out_path
+    counter = 1
+    while os.path.exists(final_path):
+        final_path = f"{base}_v{counter}{ext}"
+        counter += 1
+
+    df.to_csv(final_path, index=False, encoding="utf-8-sig")
+    print(f"[저장 완료] {final_path}")
+
+
+# ------------------------------------------------
+# 5. 메인 실행
 # ------------------------------------------------
 def main(args):
     train = pd.read_csv(args.train)
@@ -140,12 +157,11 @@ def main(args):
     print("[강도] 학습 시작")
     pred_sev = fit_models(X_text, y_sev, X_test_text)
 
-    # 제출 파일
+    # 제출 파일 → output 폴더 저장
     sub = sample.copy()
     sub["빈도"] = pred_freq
     sub["강도"] = pred_sev
-    sub.to_csv(args.out, index=False, encoding="utf-8-sig")
-    print(f"저장 완료: {args.out}")
+    save_with_versioning(sub, os.path.join("output", args.out))
 
 
 if __name__ == "__main__":
